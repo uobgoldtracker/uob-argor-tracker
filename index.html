@@ -2,9 +2,8 @@ name: Hourly Argor 100GM Price Tracker
 
 on:
   schedule:
-    # Runs at minute 0 of every hour (24/7)
     - cron: '0 * * * *'
-  workflow_dispatch: # Allows manual trigger from the Actions tab
+  workflow_dispatch:
 
 permissions:
   contents: write
